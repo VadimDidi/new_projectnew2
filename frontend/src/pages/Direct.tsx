@@ -1,0 +1,41 @@
+import React from "react";
+import { TableBlock } from "../components/runtime/TableBlock";
+
+const Direct: React.FC = () => {
+  return (
+    <div id="page-direct-7">
+    <div id="i9ldhl" style={{"height": "100vh", "fontFamily": "Arial, sans-serif", "display": "flex", "--chart-color-palette": "default"}}>
+      <nav id="ig2zkk" style={{"width": "250px", "padding": "20px", "display": "flex", "overflowY": "auto", "background": "linear-gradient(135deg, #4b3c82 0%, #5a3d91 100%)", "color": "white", "--chart-color-palette": "default", "flexDirection": "column"}}>
+        <h2 id="isy2tk" style={{"fontSize": "24px", "fontWeight": "bold", "marginTop": "0", "marginBottom": "30px", "--chart-color-palette": "default"}}>{"BESSER"}</h2>
+        <div id="i7lbz6" style={{"display": "flex", "--chart-color-palette": "default", "flexDirection": "column", "flex": "1"}}>
+          <a id="ixekwn" style={{"padding": "10px 15px", "textDecoration": "none", "marginBottom": "5px", "display": "block", "background": "transparent", "color": "white", "borderRadius": "4px", "--chart-color-palette": "default"}} href="/metriccategory">{"MetricCategory"}</a>
+          <a id="icagl8" style={{"padding": "10px 15px", "textDecoration": "none", "marginBottom": "5px", "display": "block", "background": "transparent", "color": "white", "borderRadius": "4px", "--chart-color-palette": "default"}} href="/metric">{"Metric"}</a>
+          <a id="i0qdnt" style={{"padding": "10px 15px", "textDecoration": "none", "marginBottom": "5px", "display": "block", "background": "transparent", "color": "white", "borderRadius": "4px", "--chart-color-palette": "default"}} href="/assessmentelement">{"AssessmentElement"}</a>
+          <a id="ic0kg1" style={{"padding": "10px 15px", "textDecoration": "none", "marginBottom": "5px", "display": "block", "background": "transparent", "color": "white", "borderRadius": "4px", "--chart-color-palette": "default"}} href="/element">{"Element"}</a>
+          <a id="i0iyh4" style={{"padding": "10px 15px", "textDecoration": "none", "marginBottom": "5px", "display": "block", "background": "transparent", "color": "white", "borderRadius": "4px", "--chart-color-palette": "default"}} href="/measure">{"Measure"}</a>
+          <a id="igun9b" style={{"padding": "10px 15px", "textDecoration": "none", "marginBottom": "5px", "display": "block", "background": "transparent", "color": "white", "borderRadius": "4px", "--chart-color-palette": "default"}} href="/observation">{"Observation"}</a>
+          <a id="iwwbo7" style={{"padding": "10px 15px", "textDecoration": "none", "marginBottom": "5px", "display": "block", "background": "transparent", "color": "white", "borderRadius": "4px", "--chart-color-palette": "default"}} href="/evaluation">{"Evaluation"}</a>
+          <a id="izml51" style={{"padding": "10px 15px", "textDecoration": "none", "marginBottom": "5px", "display": "block", "background": "rgba(255,255,255,0.2)", "color": "white", "borderRadius": "4px", "--chart-color-palette": "default"}} href="/direct">{"Direct"}</a>
+          <a id="iombkf" style={{"padding": "10px 15px", "textDecoration": "none", "marginBottom": "5px", "display": "block", "background": "transparent", "color": "white", "borderRadius": "4px", "--chart-color-palette": "default"}} href="/derived">{"Derived"}</a>
+          <a id="i442c5" style={{"padding": "10px 15px", "textDecoration": "none", "marginBottom": "5px", "display": "block", "background": "transparent", "color": "white", "borderRadius": "4px", "--chart-color-palette": "default"}} href="/model">{"Model"}</a>
+          <a id="izm3ff" style={{"padding": "10px 15px", "textDecoration": "none", "marginBottom": "5px", "display": "block", "background": "transparent", "color": "white", "borderRadius": "4px", "--chart-color-palette": "default"}} href="/project">{"Project"}</a>
+          <a id="i02d1k" style={{"padding": "10px 15px", "textDecoration": "none", "marginBottom": "5px", "display": "block", "background": "transparent", "color": "white", "borderRadius": "4px", "--chart-color-palette": "default"}} href="/dataset">{"Dataset"}</a>
+          <a id="i61ae4" style={{"padding": "10px 15px", "textDecoration": "none", "marginBottom": "5px", "display": "block", "background": "transparent", "color": "white", "borderRadius": "4px", "--chart-color-palette": "default"}} href="/datashape">{"Datashape"}</a>
+          <a id="iv10u8" style={{"padding": "10px 15px", "textDecoration": "none", "marginBottom": "5px", "display": "block", "background": "transparent", "color": "white", "borderRadius": "4px", "--chart-color-palette": "default"}} href="/feature">{"Feature"}</a>
+          <a id="iizelj" style={{"padding": "10px 15px", "textDecoration": "none", "marginBottom": "5px", "display": "block", "background": "transparent", "color": "white", "borderRadius": "4px", "--chart-color-palette": "default"}} href="/configuration">{"Configuration"}</a>
+          <a id="ibxaeh" style={{"padding": "10px 15px", "textDecoration": "none", "marginBottom": "5px", "display": "block", "background": "transparent", "color": "white", "borderRadius": "4px", "--chart-color-palette": "default"}} href="/confparam">{"ConfParam"}</a>
+          <a id="imd8ci" style={{"padding": "10px 15px", "textDecoration": "none", "marginBottom": "5px", "display": "block", "background": "transparent", "color": "white", "borderRadius": "4px", "--chart-color-palette": "default"}} href="/tool">{"Tool"}</a>
+          <a id="ikcw46" style={{"padding": "10px 15px", "textDecoration": "none", "marginBottom": "5px", "display": "block", "background": "transparent", "color": "white", "borderRadius": "4px", "--chart-color-palette": "default"}} href="/legalrequirement">{"LegalRequirement"}</a>
+        </div>
+        <p id="i13kn1" style={{"fontSize": "11px", "paddingTop": "20px", "marginTop": "auto", "textAlign": "center", "opacity": "0.8", "borderTop": "1px solid rgba(255,255,255,0.2)", "--chart-color-palette": "default"}}>{"© 2026 BESSER. All rights reserved."}</p>
+      </nav>
+      <main id="iswykz" style={{"padding": "40px", "overflowY": "auto", "background": "#f5f5f5", "--chart-color-palette": "default", "flex": "1"}}>
+        <h1 id="idkya2" style={{"fontSize": "32px", "marginTop": "0", "marginBottom": "10px", "color": "#333", "--chart-color-palette": "default"}}>{"Direct"}</h1>
+        <p id="ipodwa" style={{"marginBottom": "30px", "color": "#666", "--chart-color-palette": "default"}}>{"Manage Direct data"}</p>
+        <TableBlock id="table-direct-7" styles={{"width": "100%", "minHeight": "400px", "--chart-color-palette": "default"}} title="Direct List" options={{"showHeader": true, "stripedRows": false, "showPagination": true, "rowsPerPage": 5, "actionButtons": true, "columns": [{"label": "Name", "column_type": "field", "field": "name", "type": "str", "required": true}, {"label": "Description", "column_type": "field", "field": "description", "type": "str", "required": true}, {"label": "Category", "column_type": "lookup", "path": "category", "entity": "MetricCategory", "field": "name", "type": "list", "required": false}, {"label": "Measures", "column_type": "lookup", "path": "measures", "entity": "Measure", "field": "value", "type": "list", "required": false}, {"label": "DerivedBy", "column_type": "lookup", "path": "derivedBy", "entity": "Derived", "field": "expression", "type": "list", "required": false}], "formColumns": [{"column_type": "field", "field": "name", "label": "name", "type": "str", "required": true, "defaultValue": null}, {"column_type": "field", "field": "description", "label": "description", "type": "str", "required": true, "defaultValue": null}, {"column_type": "lookup", "path": "category", "field": "category", "lookup_field": "name", "entity": "MetricCategory", "type": "list", "required": false}, {"column_type": "lookup", "path": "derivedBy", "field": "derivedBy", "lookup_field": "name", "entity": "Derived", "type": "list", "required": false}, {"column_type": "lookup", "path": "measures", "field": "measures", "lookup_field": "value", "entity": "Measure", "type": "list", "required": false}]}} dataBinding={{"entity": "Direct", "endpoint": "/direct/"}} />
+      </main>
+    </div>    </div>
+  );
+};
+
+export default Direct;
